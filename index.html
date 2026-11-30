@@ -1,0 +1,944 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Melt & Zest | Sweet Meets Tangy — Bazar & Pre-Order</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Plus Jakarta Sans & Playfair Display -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-display { font-family: 'Playfair Display', serif; }
+    </style>
+</head>
+<body class="bg-[#FDF8F2] text-stone-800 antialiased">
+
+    <!-- 1. NAVIGASI (STICKY NAVBAR) -->
+    <nav class="sticky top-0 z-50 bg-[#FDF8F2]/95 backdrop-blur-md border-b border-red-900/10 shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo / Brand -->
+                <a href="#" class="flex items-center gap-2.5 font-display font-extrabold text-xl text-red-900">
+                    <span class="bg-red-900 text-amber-100 p-1.5 rounded-lg">
+                        <i data-lucide="chef-hat" class="w-5 h-5"></i>
+                    </span>
+                    MELT & ZEST
+                </a>
+
+                <!-- Menu Desktop -->
+                <div class="hidden md:flex items-center space-x-7 text-sm font-semibold text-stone-700">
+                    <a href="#tentang" class="hover:text-red-800 transition">About Us</a>
+                    <a href="#info-bazar" class="hover:text-red-800 transition">Info Bazar</a>
+                    <a href="#tim" class="hover:text-red-800 transition">Tim & Rekan</a>
+                    <a href="#testimoni" class="hover:text-red-800 transition">Social Proof & Rating</a>
+                </div>
+
+                <!-- Call to Action (CTA) Button -->
+                <div class="flex items-center gap-3">
+                    <a href="#preorder" class="bg-red-900 hover:bg-red-800 text-amber-50 text-sm font-bold px-4 py-2.5 rounded-full shadow-md shadow-red-900/20 transition flex items-center gap-2">
+                        <i data-lucide="shopping-bag" class="w-4 h-4"></i>
+                        Pre-Order Sekarang
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION & BANNER UTAMA -->
+    <header class="relative overflow-hidden bg-gradient-to-br from-[#5A1818] via-[#7A2020] to-[#3D0F0F] text-amber-50 py-16 lg:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-10 items-center">
+                <div class="lg:col-span-6">
+                    <span class="inline-block bg-amber-400/20 border border-amber-300/30 text-amber-200 text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full mb-4">
+                        BIFEST 2026. UNIVERSITAS PAMULANG SERANG
+                    </span>
+                    <h1 class="font-display text-4xl sm:text-5xl font-extrabold leading-tight mb-5 text-white">
+                        Perpaduan Manis & Segar di <span class="text-amber-300">Melt & Zest</span>
+                    </h1>
+                    <p class="text-amber-100/90 text-base sm:text-lg mb-8 leading-relaxed">
+                        Rasakan Manisnya, Segarkan Harimu. Melt & Zest menghadirkan Roti Ice Cream dan Asinan Buah yang dibuat segar untuk pengunjung Bazar BISFEST 2026. Pre-Order sekarang dan jangan sampai kehabisan!
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#preorder" class="bg-amber-400 hover:bg-amber-300 text-red-950 font-extrabold px-7 py-3.5 rounded-xl shadow-lg transition flex items-center gap-2">
+                            Pre-Order Sekarang
+                            <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                        </a>
+                        <a href="#info-bazar" class="bg-white/10 hover:bg-white/20 text-white font-semibold px-6 py-3.5 rounded-xl border border-white/20 transition">
+                            Info Stan Bazar
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Logo Bazar -->
+                <div class="lg:col-span-6 relative">
+                    <div class="rounded-2xl overflow-hidden border-4 border-amber-200/40 shadow-2xl bg-[#FAF5E8] p-4 sm:p-6 flex items-center justify-center">
+                        <img id="logo-bazar-img"
+                             src="logo-melt-zest.jpeg"
+                             alt="Logo Bazar Melt & Zest - Sweet & Tangy Delights"
+                             class="w-full max-h-80 object-contain">
+                    </div>
+                    <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 bg-white text-stone-900 p-4 rounded-xl shadow-xl border border-red-900/10 flex items-center gap-3">
+                        <div class="bg-red-100 text-red-900 p-2.5 rounded-lg">
+                            <i data-lucide="flame" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <p class="text-xs text-stone-500 font-semibold">BIFEST 2026 • @melt_zest</p>
+                            <p class="font-extrabold text-sm text-red-900">Roti Ice Cream & Asinan Buah</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- 3. ABOUT US (BIDANG USAHA & KONSEP "SWEET MEETS TANGY") -->
+    <section id="tentang" class="py-20 bg-white">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <!-- Foto Produk Wirausaha -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="space-y-2">
+                        <img id="foto-roti-img"
+                             src="roti-ice-cream.jpeg"
+                             alt="Roti Ice Cream Melt & Zest"
+                             class="rounded-2xl h-56 w-full object-cover shadow-md border border-stone-100">
+                        <p class="text-xs font-bold text-center text-red-900">Melt — Roti Ice Cream (Rp 13.000)</p>
+                    </div>
+                    <div class="space-y-2 mt-6">
+                        <img id="foto-asinan-img"
+                             src="asinan-buah.jpg"
+                             alt="Asinan Buah Melt & Zest"
+                             class="rounded-2xl h-56 w-full object-cover shadow-md border border-stone-100">
+                        <p class="text-xs font-bold text-center text-red-900">Zest — Asinan Buah (Rp 10.000)</p>
+                    </div>
+                </div>
+
+                <div>
+                    <span class="text-red-800 font-bold text-sm uppercase tracking-wider">About Us</span>
+                    <h2 class="font-display text-3xl font-extrabold text-stone-900 mt-2 mb-4">
+                        Bidang Usaha & Konsep "Sweet Meets Tangy"
+                    </h2>
+                    <p class="text-stone-600 leading-relaxed mb-4">
+                        <strong>Melt & Zest</strong> adalah usaha rintisan di bidang <strong>Food & Beverage (F&B)</strong> untuk kegiatan bazar kelompok, yang memadukan camilan manis lumer dengan jajanan buah segar dalam satu booth.
+                    </p>
+                    <p class="text-stone-600 leading-relaxed mb-6">
+                        Sebagai usaha yang baru dibuka, kami mengutamakan kesegaran bahan, kebersihan proses pembuatan, serta harga terjangkau agar cocok dinikmati seluruh pengunjung bazar—baik yang ingin manja dengan <strong>Roti Ice Cream (Rp 13.000)</strong> maupun yang ingin menyegarkan tenggorokan dengan <strong>Asinan Buah (Rp 10.000)</strong>.
+                    </p>
+                    <div class="grid grid-cols-2 gap-4 pt-4 border-t border-stone-100">
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="ice-cream-cone" class="w-6 h-6 text-red-800 shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Roti Ice Cream • 13K</h4>
+                                <p class="text-xs text-stone-500">Lembut, dingin, dan topping melimpah</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <i data-lucide="citrus" class="w-6 h-6 text-red-800 shrink-0 mt-0.5"></i>
+                            <div>
+                                <h4 class="font-bold text-sm">Asinan Buah • 10K</h4>
+                                <p class="text-xs text-stone-500">Segar, asam-manis-pedas pas di lidah</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3B. LOKASI, JADWAL & ALUR PRODUKSI PELAYANAN BAZAR -->
+    <section id="info-bazar" class="py-20 bg-[#FDF8F2] border-t border-red-900/10">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-red-800 font-bold text-xs uppercase tracking-[0.2em]">Agenda & Operasional Lapangan</span>
+                <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-stone-900 mt-2">
+                    Lokasi, Jadwal & Alur Pelayanan Bazar
+                </h2>
+                <p class="text-sm text-stone-600 mt-2">
+                    Kunjungi stan <strong>Melt & Zest</strong> pada agenda BISFEST 2026 atau lakukan pemesanan secara online.
+                </p>
+            </div>
+
+            <!-- Kartu Informasi Utama (2 Kolom Asimetris) -->
+            <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+                <!-- Kolom Kiri: Jadwal & Lokasi -->
+                <div class="lg:col-span-5 bg-red-950 text-amber-50 rounded-3xl p-6 sm:p-8 flex flex-col justify-between shadow-xl">
+                    <div>
+                        <span class="inline-flex items-center gap-1.5 bg-amber-400/20 text-amber-300 text-[11px] font-extrabold uppercase tracking-wider px-3 py-1 rounded-full border border-amber-300/30 mb-4">
+                            <i data-lucide="store" class="w-3.5 h-3.5"></i>
+                            Titik Kumpul Bazar
+                        </span>
+                        <h3 class="font-display text-2xl font-extrabold text-white mb-6">
+                            Stan Melt & Zest • BISFEST 2026
+                        </h3>
+
+                        <div class="space-y-4 text-sm">
+                            <div class="flex items-start gap-3.5 pb-4 border-b border-white/10">
+                                <i data-lucide="calendar-days" class="w-5 h-5 text-amber-300 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="text-[11px] uppercase tracking-wider text-amber-200/70 font-bold">Hari & Tanggal</p>
+                                    <p class="font-bold text-white">Rabu, 02 Desember 2026</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 pb-4 border-b border-white/10">
+                                <i data-lucide="clock-3" class="w-5 h-5 text-amber-300 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="text-[11px] uppercase tracking-wider text-amber-200/70 font-bold">Waktu Berlangsung</p>
+                                    <p class="font-bold text-white">08.00 – selesai</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5 pb-4 border-b border-white/10">
+                                <i data-lucide="map-pin" class="w-5 h-5 text-amber-300 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="text-[11px] uppercase tracking-wider text-amber-200/70 font-bold">Lokasi Kampus</p>
+                                    <p class="font-bold text-white">Universitas Pamulang Kampus Kota Serang (Area BISFEST)</p>
+                                </div>
+                            </div>
+
+                            <div class="flex items-start gap-3.5">
+                                <i data-lucide="instagram" class="w-5 h-5 text-amber-300 shrink-0 mt-0.5"></i>
+                                <div>
+                                    <p class="text-[11px] uppercase tracking-wider text-amber-200/70 font-bold">Instagram & Kontak Admin</p>
+                                    <p class="font-bold text-amber-300">@melt_zest</p>
+                                    <p class="text-xs text-amber-100/80 mt-0.5">WA Admin (Latifah Hanum): 087884846605</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 pt-4 border-t border-white/15 text-xs text-amber-100/80">
+                        Tersedia layanan <strong>Ambil di Stan</strong> maupun <strong>Antar ke Kelas (Area Kampus)</strong>.
+                    </div>
+                </div>
+
+                <!-- Kolom Kanan: Alur Produksi & Pelayanan -->
+                <div class="lg:col-span-7 bg-white border border-red-900/15 rounded-3xl p-6 sm:p-8 shadow-md flex flex-col justify-between">
+                    <div>
+                        <span class="text-red-800 font-bold text-xs uppercase tracking-wider">Standar Operasional Stan</span>
+                        <h3 class="font-display text-2xl font-extrabold text-stone-900 mt-1 mb-2">
+                            Alur Produksi & Pelayanan
+                        </h3>
+                        <p class="text-sm text-stone-600 mb-6">
+                            Proses pemesanan hingga pembayaran dirancang ringkas agar antrean tetap tertib dan produk sampai dalam kondisi segar.
+                        </p>
+
+                        <div class="space-y-4">
+                            <!-- Tahap 1 -->
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-[#FDF8F2] border border-red-900/10">
+                                <div class="w-9 h-9 rounded-full bg-red-900 text-amber-50 font-extrabold text-sm flex items-center justify-center shrink-0">
+                                    1
+                                </div>
+                                <div>
+                                    <h4 class="font-extrabold text-stone-900 text-base">Order melalui Stan / Online</h4>
+                                    <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+                                        Pesan langsung di stan bazar BISFEST atau kirim pre-order online melalui form website yang terhubung ke WhatsApp.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Tahap 2 -->
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-[#FDF8F2] border border-red-900/10">
+                                <div class="w-9 h-9 rounded-full bg-amber-600 text-white font-extrabold text-sm flex items-center justify-center shrink-0">
+                                    2
+                                </div>
+                                <div>
+                                    <h4 class="font-extrabold text-stone-900 text-base">Tim akan Menyiapkan</h4>
+                                    <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+                                        Tim Melt & Zest mengemas Roti Ice Cream / Asinan Buah secara higienis sesuai pesanan untuk diambil di stan atau diantar ke kelas/area kampus.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Tahap 3 -->
+                            <div class="flex items-start gap-4 p-4 rounded-2xl bg-[#FDF8F2] border border-red-900/10">
+                                <div class="w-9 h-9 rounded-full bg-stone-900 text-amber-200 font-extrabold text-sm flex items-center justify-center shrink-0">
+                                    3
+                                </div>
+                                <div>
+                                    <h4 class="font-extrabold text-stone-900 text-base">Pembayaran melalui Cash / QRIS</h4>
+                                    <p class="text-xs sm:text-sm text-stone-600 mt-0.5">
+                                        Selesaikan pembayaran dengan mudah menggunakan uang tunai (<strong>Cash</strong>) atau pemindaian <strong>QRIS</strong>.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 pt-4 border-t border-stone-100 flex flex-wrap items-center justify-between gap-3 text-xs text-stone-500">
+                        <span>Metode bayar: <strong>Cash & QRIS</strong></span>
+                        <a href="#preorder" class="text-red-900 font-extrabold hover:underline inline-flex items-center gap-1">
+                            Mulai Pesan Sekarang <i data-lucide="chevron-right" class="w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. TIM KELOMPOK & REKAN KERJA SAMA -->
+    <section id="tim" class="py-20 bg-[#FDF8F2] border-y border-red-900/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="text-red-800 font-bold text-sm uppercase tracking-wider">Struktur Kelompok & Rekan</span>
+                <h2 class="font-display text-3xl font-extrabold text-stone-900 mt-2">Anggota Kelompok Melt & Zest</h2>
+                <p class="text-stone-600 mt-2 font-medium">
+                    Kolaborasi Tugas Mata Kuliah Kewirausahaan (Dosen Pengampu Ita Hardianti S.T.,MIR) & Pemrograman Web (Dosen Pengampu Leo Sandi S.Kom.,M.Kom)
+                </p>
+            </div>
+
+            <!-- Grid 7 Anggota Kelompok -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-14">
+                <!-- 1 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center">
+                    <img src="https://ui-avatars.com/api/?name=Amalia+Putri&background=7f1d1d&color=fef3c7&size=128"
+                         alt="Amalia Putri" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Amalia Putri</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700773</p>
+                    <span class="inline-block mt-2 bg-red-900 text-amber-50 text-[11px] font-bold px-3 py-0.5 rounded-full">Ketua</span>
+                </div>
+
+                <!-- 2 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center">
+                    <img src="https://ui-avatars.com/api/?name=Mochamad+Eli+Maulia&background=991b1b&color=fef3c7&size=128"
+                         alt="Mochamad Eli Maulia" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Mochamad Eli Maulia</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700636</p>
+                    <span class="inline-block mt-2 bg-amber-100 text-red-900 text-[11px] font-bold px-3 py-0.5 rounded-full">Operasional</span>
+                </div>
+
+                <!-- 3 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center">
+                    <img src="https://ui-avatars.com/api/?name=Muhammad+Bany+Abdul+Hafiizh&background=991b1b&color=fef3c7&size=128"
+                         alt="Muhammad Bany Abdul Hafiizh" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Muhammad Bany Abdul Hafiizh</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700323</p>
+                    <span class="inline-block mt-2 bg-amber-100 text-red-900 text-[11px] font-bold px-3 py-0.5 rounded-full">Operasional</span>
+                </div>
+
+                <!-- 4 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center">
+                    <img src="https://ui-avatars.com/api/?name=Dea+Amalia&background=b91c1c&color=fef3c7&size=128"
+                         alt="Dea Amalia" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Dea Amalia</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700364</p>
+                    <span class="inline-block mt-2 bg-amber-100 text-red-900 text-[11px] font-bold px-3 py-0.5 rounded-full">Pemasaran</span>
+                </div>
+
+                <!-- 5 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center">
+                    <img src="https://ui-avatars.com/api/?name=Milda+Lidiawati+Solehah&background=b91c1c&color=fef3c7&size=128"
+                         alt="Milda Lidiawati Solehah" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Milda Lidiawati Solehah</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700777</p>
+                    <span class="inline-block mt-2 bg-amber-100 text-red-900 text-[11px] font-bold px-3 py-0.5 rounded-full">Pemasaran</span>
+                </div>
+
+                <!-- 6 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center">
+                    <img src="https://ui-avatars.com/api/?name=Latifah+Hanum&background=7f1d1d&color=fef3c7&size=128"
+                         alt="Latifah Hanum" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Latifah Hanum</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700706</p>
+                    <span class="inline-block mt-2 bg-amber-100 text-red-900 text-[11px] font-bold px-3 py-0.5 rounded-full">Keuangan</span>
+                </div>
+
+                <!-- 7 -->
+                <div class="bg-white p-5 rounded-2xl shadow-sm border border-red-900/10 text-center sm:col-span-2 lg:col-span-2">
+                    <img src="https://ui-avatars.com/api/?name=Wildan+Albuchori&background=450a0a&color=fef3c7&size=128"
+                         alt="Wildan Albuchori" class="w-16 h-16 rounded-full mx-auto mb-3 shadow">
+                    <h3 class="font-bold text-base text-stone-900">Wildan Albuchori</h3>
+                    <p class="text-xs text-stone-400 font-mono">241091700769</p>
+                    <span class="inline-block mt-2 bg-amber-100 text-red-900 text-[11px] font-bold px-3 py-0.5 rounded-full">Teknologi / Media Digital</span>
+                </div>
+            </div>
+
+            <!-- Rekan & Mitra Pendukung (Bidang Akademik) -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-red-900/10 shadow-sm">
+                <p class="text-center text-xs font-bold uppercase tracking-widest text-stone-400 mb-6">
+                    Rekan & Mitra Pendukung (Bidang Akademik)
+                </p>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 text-center">
+                    <div class="p-4 bg-[#FDF8F2] rounded-xl border border-red-900/10 flex flex-col justify-center">
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-red-800 mb-1">Institusi</span>
+                        <p class="font-bold text-red-950 text-sm">Universitas Pamulang Serang</p>
+                    </div>
+                    <div class="p-4 bg-[#FDF8F2] rounded-xl border border-red-900/10 flex flex-col justify-center">
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-red-800 mb-1">Program Studi</span>
+                        <p class="font-bold text-red-950 text-sm">Prodi Sistem Informasi</p>
+                    </div>
+                    <div class="p-4 bg-[#FDF8F2] rounded-xl border border-red-900/10 flex flex-col justify-center">
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-red-800 mb-1">Dosen Mata Kuliah Pengampu</span>
+                        <p class="font-bold text-red-950 text-sm">Ita Hardianti S.T., MIR</p>
+                    </div>
+                    <div class="p-4 bg-[#FDF8F2] rounded-xl border border-red-900/10 flex flex-col justify-center">
+                        <span class="text-[10px] font-extrabold uppercase tracking-wider text-red-800 mb-1">Penyelenggara Event</span>
+                        <p class="font-bold text-red-950 text-sm">Panitia BISFEST 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. FORM TRANSAKSI PRE-ORDER -->
+    <section id="preorder" class="py-20 bg-white">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="bg-[#FDF8F2] rounded-3xl shadow-xl border border-red-900/15 overflow-hidden grid lg:grid-cols-5">
+
+                <!-- Kiri: Pilihan Menu & Form -->
+                <div class="lg:col-span-3 p-6 sm:p-10 bg-white">
+                    <span class="text-red-800 font-bold text-xs uppercase tracking-wider">Transaksi Pre-Order</span>
+                    <h2 class="font-display text-2xl sm:text-3xl font-extrabold text-stone-900 mt-1 mb-2">Form Pre-Order Melt & Zest</h2>
+                    <p class="text-sm text-stone-500 mb-6">Pilih jumlah menu yang ingin dipesan, total harga dihitung otomatis dan rinciannya langsung dikirim ke WhatsApp Admin.</p>
+
+                    <div class="space-y-4">
+                        <!-- Menu 1: Roti Ice Cream -->
+                        <div class="flex items-center justify-between p-5 rounded-2xl border-2 border-stone-100 hover:border-red-800/40 transition bg-[#FDF8F2]/60">
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-wider bg-red-100 text-red-900 px-2 py-0.5 rounded">Sweet • Melt</span>
+                                <h4 class="font-extrabold text-lg text-stone-900 mt-1">Roti Ice Cream</h4>
+                                <p class="text-xs text-stone-500">Roti lembut dengan es krim, saus cokelat, oreo & kacang</p>
+                                <p class="text-base font-extrabold text-red-900 mt-1.5">Rp 13.000</p>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <button type="button" onclick="ubahQty('roti', -1)" class="w-9 h-9 rounded-xl bg-stone-200 hover:bg-stone-300 font-bold text-lg">-</button>
+                                <input id="qty-roti" type="number" min="0" value="1" onchange="hitungTotal()"
+                                       aria-label="Jumlah Roti Ice Cream"
+                                       class="w-12 text-center font-extrabold text-stone-900 bg-white border border-stone-200 rounded-xl py-1.5">
+                                <button type="button" onclick="ubahQty('roti', 1)" class="w-9 h-9 rounded-xl bg-red-900 hover:bg-red-800 text-amber-50 font-bold text-lg">+</button>
+                            </div>
+                        </div>
+
+                        <!-- Menu 2: Asinan Buah -->
+                        <div class="flex items-center justify-between p-5 rounded-2xl border-2 border-stone-100 hover:border-red-800/40 transition bg-[#FDF8F2]/60">
+                            <div>
+                                <span class="text-[10px] font-bold uppercase tracking-wider bg-amber-100 text-amber-900 px-2 py-0.5 rounded">Tangy • Zest</span>
+                                <h4 class="font-extrabold text-lg text-stone-900 mt-1">Asinan Buah</h4>
+                                <p class="text-xs text-stone-500">Potongan buah segar dengan kuah asam-manis-pedas menyegarkan</p>
+                                <p class="text-base font-extrabold text-red-900 mt-1.5">Rp 10.000</p>
+                            </div>
+                            <div class="flex items-center gap-2.5">
+                                <button type="button" onclick="ubahQty('asinan', -1)" class="w-9 h-9 rounded-xl bg-stone-200 hover:bg-stone-300 font-bold text-lg">-</button>
+                                <input id="qty-asinan" type="number" min="0" value="1" onchange="hitungTotal()"
+                                       aria-label="Jumlah Asinan Buah"
+                                       class="w-12 text-center font-extrabold text-stone-900 bg-white border border-stone-200 rounded-xl py-1.5">
+                                <button type="button" onclick="ubahQty('asinan', 1)" class="w-9 h-9 rounded-xl bg-red-900 hover:bg-red-800 text-amber-50 font-bold text-lg">+</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Data Pemesan -->
+                    <form id="form-preorder" onsubmit="kirimPesananWA(event)" class="mt-7 space-y-4">
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="nama-pemesan" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                    Nama Pemesan *
+                                </label>
+                                <input id="nama-pemesan" type="text" required placeholder="Contoh: Rina Maharani"
+                                       class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm">
+                            </div>
+                            <div>
+                                <label for="wa-pemesan" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                    No. WhatsApp Pemesan *
+                                </label>
+                                <input id="wa-pemesan" type="tel" required placeholder="08xxxxxxxxxx"
+                                       class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm">
+                            </div>
+                        </div>
+
+                        <div class="grid sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="metode-ambil" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                    Opsi Pengambilan / Pengantaran
+                                </label>
+                                <select id="metode-ambil" onchange="hitungTotal()"
+                                        class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm bg-white">
+                                    <option value="Ambil di Stan">Ambil di Stan</option>
+                                    <option value="Antar ke Kelas (Area Kampus)">Antar ke Kelas (Area Kampus)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label for="metode-bayar" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                    Metode Pembayaran
+                                </label>
+                                <select id="metode-bayar" class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm bg-white">
+                                    <option value="Cash">Cash</option>
+                                    <option value="QRIS">QRIS</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <!-- Note Ongkir -->
+                        <div class="bg-amber-50 border border-amber-300 text-amber-950 rounded-xl px-4 py-3 text-xs font-semibold flex items-start gap-2.5">
+                            <i data-lucide="info" class="w-4 h-4 text-amber-700 shrink-0 mt-0.5"></i>
+                            <span>pada opsi antar ke kelas/area kampus akan adanya ongkos kirim sejumlah Rp. 3.000</span>
+                        </div>
+
+                        <div>
+                            <label for="catatan-pesanan" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                Catatan Tambahan
+                            </label>
+                            <textarea id="catatan-pesanan" rows="2" placeholder="Isi kode kelas jika memilih antar ke kelas/area kampus"
+                                      class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm"></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full bg-red-900 hover:bg-red-800 text-amber-50 font-extrabold py-3.5 px-6 rounded-xl shadow-lg shadow-red-900/20 transition flex items-center justify-center gap-2">
+                            <i data-lucide="send" class="w-4 h-4"></i>
+                            Kirim Rincian ke WA Admin
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Kanan: Ringkasan Pesanan -->
+                <div class="lg:col-span-2 bg-[#3D0F0F] text-amber-50 p-6 sm:p-10 flex flex-col justify-between">
+                    <div>
+                        <span class="text-xs font-bold uppercase tracking-wider text-amber-300">Ringkasan Pesanan</span>
+                        <h3 class="font-display text-2xl font-extrabold text-white mt-1 mb-6">Detail Transaksi</h3>
+
+                        <div class="space-y-3 text-sm border-b border-white/15 pb-5">
+                            <div class="flex justify-between">
+                                <span id="ringkasan-roti">Roti Ice Cream (x1)</span>
+                                <span id="subtotal-roti" class="font-bold">Rp 13.000</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span id="ringkasan-asinan">Asinan Buah (x1)</span>
+                                <span id="subtotal-asinan" class="font-bold">Rp 10.000</span>
+                            </div>
+                            <div class="flex justify-between text-amber-200/90 pt-1">
+                                <span id="label-ongkir">Ongkir (Ambil di Stan)</span>
+                                <span id="biaya-ongkir" class="font-bold">Rp 0</span>
+                            </div>
+                        </div>
+
+                        <div class="flex justify-between items-baseline pt-5">
+                            <span class="text-amber-200/80 text-sm font-semibold">Total Item</span>
+                            <span id="total-item" class="font-bold text-base">2 Porsi</span>
+                        </div>
+
+                        <div class="flex justify-between items-baseline mt-3">
+                            <span class="text-amber-200/80 text-sm font-semibold">Total Pembayaran</span>
+                            <span id="total-harga" class="font-display text-3xl font-extrabold text-amber-300">Rp 23.000</span>
+                        </div>
+                    </div>
+
+                    <div class="mt-8 bg-white/10 border border-white/10 rounded-2xl p-4 text-xs text-amber-100/85 space-y-1.5">
+                        <p class="font-bold text-amber-300">Admin & Layanan Bazar:</p>
+                        <p>Admin WA: Latifah Hanum (087884846605)</p>
+                        <p>Rabu, 02 Desember 2026 • 08.00 – selesai</p>
+                        <p>UNPAM Kampus Kota Serang • IG: @melt_zest</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. RATING SETELAH TRANSAKSI & SOCIAL PROOF OTOMATIS -->
+    <section id="testimoni" class="py-20 bg-[#3D0F0F] text-amber-50">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                <div>
+                    <span class="text-amber-300 font-bold text-sm uppercase tracking-wider">Social Proof & Rating Pembeli</span>
+                    <h2 class="font-display text-3xl font-extrabold mt-1 text-white">Rating Setelah Transaksi & Ulasan</h2>
+                </div>
+                <div class="bg-white/10 border border-white/15 rounded-2xl px-5 py-3.5 flex items-center gap-3 self-start md:self-auto">
+                    <span class="text-amber-300 text-2xl font-extrabold" id="rata-rata-rating">0.0</span>
+                    <div>
+                        <div class="text-amber-400 text-sm leading-none" id="bintang-rata-rata">☆☆☆☆☆</div>
+                        <p class="text-xs text-amber-100/75 mt-1"><span id="jumlah-ulasan">0</span> ulasan tercatat</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form Rating Setelah Transaksi -->
+            <div id="rating-setelah-transaksi" class="bg-white text-stone-900 rounded-3xl p-6 sm:p-8 shadow-xl mb-12">
+                <div class="flex items-center gap-2 text-red-900 font-extrabold text-xs uppercase tracking-wider mb-1">
+                    <i data-lucide="star" class="w-4 h-4 fill-amber-400 text-amber-500"></i>
+                    Rating Setelah Transaksi
+                </div>
+                <h3 class="font-display text-2xl font-extrabold text-stone-900 mb-4">Bagaimana Pengalaman Pesanan Anda?</h3>
+
+                <form id="form-rating" onsubmit="tambahRatingOtomatis(event)" class="space-y-4">
+                    <div class="grid sm:grid-cols-3 gap-4">
+                        <div>
+                            <label for="nama-pengulas" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                Nama Anda *
+                            </label>
+                            <input id="nama-pengulas" type="text" required placeholder="Contoh: Ningsih (mahasiswa manajemen)"
+                                   class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm">
+                        </div>
+                        <div>
+                            <label for="menu-diulas" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                Menu / Layanan
+                            </label>
+                            <select id="menu-diulas" class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm bg-white">
+                                <option value="Roti Ice Cream & Asinan Buah">Roti Ice Cream & Asinan Buah</option>
+                                <option value="Roti Ice Cream (13K)">Roti Ice Cream (13K)</option>
+                                <option value="Asinan Buah (10K)">Asinan Buah (10K)</option>
+                                <option value="Antar ke Kelas (Area Kampus)">Antar ke Kelas (Area Kampus)</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="nilai-rating" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                                Rating Bintang *
+                            </label>
+                            <select id="nilai-rating" required class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm bg-white font-bold text-amber-700">
+                                <option value="5">★★★★★ (5/5 - Sangat Puas)</option>
+                                <option value="4">★★★★☆ (4/5 - Puas)</option>
+                                <option value="3">★★★☆☆ (3/5 - Cukup)</option>
+                                <option value="2">★★☆☆☆ (2/5 - Kurang)</option>
+                                <option value="1">★☆☆☆☆ (1/5 - Perlu Perbaikan)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label for="komentar-rating" class="block text-xs font-bold uppercase tracking-wider text-stone-600 mb-1.5">
+                            Ulasan / Komentar *
+                        </label>
+                        <textarea id="komentar-rating" rows="2" required placeholder="Tulis kesan rasa produk atau pelayanan stan / pengantaran ke kelas..."
+                                  class="w-full px-4 py-2.5 rounded-xl border border-stone-200 focus:outline-none focus:border-red-800 text-sm"></textarea>
+                    </div>
+
+                    <div class="flex flex-wrap items-center justify-between gap-3">
+                        <span id="status-rating" class="text-xs font-bold text-emerald-700"></span>
+                        <button type="submit"
+                                class="bg-red-900 hover:bg-red-800 text-amber-50 font-extrabold px-6 py-3 rounded-xl shadow-md transition inline-flex items-center gap-2">
+                            <i data-lucide="sparkles" class="w-4 h-4"></i>
+                            Kirim Rating Otomatis
+                        </button>
+                    </div>
+                </form>
+            </div>
+
+            <!-- Daftar Ulasan yang Ter-upload Otomatis -->
+            <div id="daftar-ulasan" class="grid md:grid-cols-3 gap-6"></div>
+        </div>
+    </section>
+
+    <!-- 7. FOOTER -->
+    <footer class="bg-stone-950 text-stone-400 py-10 border-t border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+            <div>
+                <p class="font-display font-extrabold text-lg text-amber-100">MELT & ZEST</p>
+                <p class="text-xs text-stone-500 mt-1">Sweet Meets Tangy • BISFEST 2026 Universitas Pamulang Serang</p>
+            </div>
+            <p class="text-xs text-stone-500">
+                IG: <span class="text-amber-300 font-semibold">@melt_zest</span> • WA Admin (Latifah Hanum): <span class="text-amber-300 font-semibold">087884846605</span>
+            </p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT INTERAKTIVITAS, FALLBACK GAMBAR, RATING OTOMATIS & IKON -->
+    <script>
+        const HARGA_ROTI = 13000;
+        const HARGA_ASINAN = 10000;
+        const ONGKIR_KELAS = 3000;
+        const NAMA_ADMIN_WA = 'Latifah Hanum';
+        const WA_ADMIN = '6287884846605';
+        // Key diganti ke v2 agar sisa ulasan bawaan lama di browser ikut hilang
+        const STORAGE_KEY_RATINGS = 'melt_zest_ratings_v2';
+
+        // Fallback SVG logo Melt & Zest jika logo-melt-zest.png belum berada di folder yang sama
+        const LOGO_SVG_FALLBACK = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 380" width="600" height="380">
+                <rect width="600" height="380" rx="24" fill="#FAF5E8"/>
+                <ellipse cx="300" cy="190" rx="255" ry="158" fill="#FFFDF7" stroke="#A61C3C" stroke-width="8"/>
+                <ellipse cx="300" cy="190" rx="242" ry="146" fill="none" stroke="#D96B7E" stroke-width="3"/>
+                <path d="M135 165 A165 130 0 0 1 465 165" fill="none" stroke="#F59E0B" stroke-width="5"/>
+                <path d="M148 168 A152 120 0 0 1 452 168" fill="none" stroke="#10B981" stroke-width="5"/>
+                <path d="M161 171 A139 110 0 0 1 439 171" fill="none" stroke="#3B82F6" stroke-width="5"/>
+                <rect x="255" y="92" width="90" height="34" rx="8" fill="#E8A86C" stroke="#7A2020" stroke-width="3"/>
+                <circle cx="300" cy="82" r="28" fill="#FFF6DB" stroke="#7A2020" stroke-width="3"/>
+                <circle cx="308" cy="53" r="11" fill="#DC2626" stroke="#7A2020" stroke-width="2.5"/>
+                <path d="M308 42 Q324 32 332 45 Q318 52 308 42 Z" fill="#16A34A"/>
+                <text x="300" y="182" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="64" fill="#F2859B" stroke="#7A1C2E" stroke-width="2.5">Melt</text>
+                <text x="300" y="184" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="34" fill="#A61C3C">&amp;</text>
+                <text x="300" y="236" text-anchor="middle" font-family="Arial Black, sans-serif" font-weight="900" font-size="62" fill="#B91C3C" stroke="#6E1123" stroke-width="2.5">ZEST</text>
+                <rect x="165" y="250" width="270" height="34" rx="10" fill="#8B1E32"/>
+                <text x="300" y="272" text-anchor="middle" font-family="Arial, sans-serif" font-weight="800" font-size="14" letter-spacing="1.5" fill="#FDE68A">SWEET &amp; TANGY DELIGHTS</text>
+            </svg>
+        `);
+
+        // Fallback SVG ilustrasi Asinan Buah
+        const ASINAN_SVG_FALLBACK = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+                <rect width="500" height="400" fill="#2A1816"/>
+                <ellipse cx="145" cy="145" rx="95" ry="38" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+                <ellipse cx="145" cy="145" rx="84" ry="30" fill="#DC4C2A"/>
+                <ellipse cx="345" cy="145" rx="95" ry="38" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+                <ellipse cx="345" cy="145" rx="84" ry="30" fill="#C93B1E"/>
+                <ellipse cx="145" cy="285" rx="95" ry="38" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+                <ellipse cx="145" cy="285" rx="84" ry="30" fill="#DF4E2B"/>
+                <ellipse cx="345" cy="285" rx="95" ry="38" fill="#E5E7EB" stroke="#9CA3AF" stroke-width="4"/>
+                <ellipse cx="345" cy="285" rx="84" ry="30" fill="#E0522E"/>
+                <text x="250" y="382" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="16" fill="#FDE68A">Asinan Buah Segar</text>
+            </svg>
+        `);
+
+        // Fallback SVG ilustrasi Roti Ice Cream Cup
+        const ROTI_SVG_FALLBACK = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(`
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" width="500" height="400">
+                <rect width="500" height="400" fill="#E5E7EB"/>
+                <rect x="75" y="135" width="120" height="105" rx="12" fill="#C68B59" stroke="#8C5832" stroke-width="3"/>
+                <circle cx="115" cy="132" r="28" fill="#F472B6"/>
+                <circle cx="155" cy="132" r="28" fill="#FEF08A"/>
+                <circle cx="135" cy="118" r="14" fill="#3B2314"/>
+                <rect x="230" y="125" width="120" height="105" rx="12" fill="#C68B59" stroke="#8C5832" stroke-width="3"/>
+                <circle cx="268" cy="122" r="28" fill="#F472B6"/>
+                <circle cx="308" cy="122" r="28" fill="#D9A077"/>
+                <circle cx="288" cy="108" r="15" fill="#3B2314"/>
+                <rect x="70" y="255" width="125" height="110" rx="12" fill="#C68B59" stroke="#8C5832" stroke-width="3"/>
+                <circle cx="108" cy="252" r="28" fill="#D9A077"/>
+                <circle cx="150" cy="252" r="28" fill="#FEF08A"/>
+                <circle cx="130" cy="238" r="15" fill="#3B2314"/>
+                <rect x="235" y="255" width="125" height="110" rx="12" fill="#C68B59" stroke="#8C5832" stroke-width="3"/>
+                <circle cx="272" cy="252" r="28" fill="#D9A077"/>
+                <circle cx="315" cy="252" r="28" fill="#F472B6"/>
+                <circle cx="295" cy="238" r="15" fill="#3B2314"/>
+            </svg>
+        `);
+
+        function pasangFallbackGambar() {
+            const logoImg = document.getElementById('logo-bazar-img');
+            const rotiImg = document.getElementById('foto-roti-img');
+            const asinanImg = document.getElementById('foto-asinan-img');
+
+            if (logoImg) {
+                logoImg.onerror = () => {
+                    logoImg.onerror = null;
+                    logoImg.src = LOGO_SVG_FALLBACK;
+                };
+            }
+            if (rotiImg) {
+                rotiImg.onerror = () => {
+                    rotiImg.onerror = null;
+                    rotiImg.src = ROTI_SVG_FALLBACK;
+                };
+            }
+            if (asinanImg) {
+                asinanImg.onerror = () => {
+                    asinanImg.onerror = null;
+                    asinanImg.src = ASINAN_SVG_FALLBACK;
+                };
+            }
+        }
+
+        function formatRupiah(angka) {
+            return 'Rp ' + Number(angka || 0).toLocaleString('id-ID');
+        }
+
+        function isAntarKelas() {
+            const metodeAmbil = document.getElementById('metode-ambil')?.value || '';
+            return metodeAmbil.toLowerCase().includes('antar ke kelas');
+        }
+
+        function ubahQty(menu, delta) {
+            const input = document.getElementById(`qty-${menu}`);
+            const nilaiBaru = Math.max(0, (parseInt(input.value, 10) || 0) + delta);
+            input.value = nilaiBaru;
+            hitungTotal();
+        }
+
+        function hitungTotal() {
+            const qtyRoti = Math.max(0, parseInt(document.getElementById('qty-roti').value, 10) || 0);
+            const qtyAsinan = Math.max(0, parseInt(document.getElementById('qty-asinan').value, 10) || 0);
+
+            document.getElementById('qty-roti').value = qtyRoti;
+            document.getElementById('qty-asinan').value = qtyAsinan;
+
+            const subRoti = qtyRoti * HARGA_ROTI;
+            const subAsinan = qtyAsinan * HARGA_ASINAN;
+            const totalItem = qtyRoti + qtyAsinan;
+            const ongkir = (totalItem > 0 && isAntarKelas()) ? ONGKIR_KELAS : 0;
+            const totalHarga = subRoti + subAsinan + ongkir;
+
+            document.getElementById('ringkasan-roti').textContent = `Roti Ice Cream (x${qtyRoti})`;
+            document.getElementById('ringkasan-asinan').textContent = `Asinan Buah (x${qtyAsinan})`;
+            document.getElementById('subtotal-roti').textContent = formatRupiah(subRoti);
+            document.getElementById('subtotal-asinan').textContent = formatRupiah(subAsinan);
+            document.getElementById('label-ongkir').textContent = isAntarKelas()
+                ? 'Ongkir (Antar ke Kelas / Area Kampus)'
+                : 'Ongkir (Ambil di Stan)';
+            document.getElementById('biaya-ongkir').textContent = formatRupiah(ongkir);
+            document.getElementById('total-item').textContent = `${totalItem} Porsi`;
+            document.getElementById('total-harga').textContent = formatRupiah(totalHarga);
+        }
+
+        function kirimPesananWA(event) {
+            event.preventDefault();
+
+            const qtyRoti = Math.max(0, parseInt(document.getElementById('qty-roti').value, 10) || 0);
+            const qtyAsinan = Math.max(0, parseInt(document.getElementById('qty-asinan').value, 10) || 0);
+
+            if (qtyRoti + qtyAsinan === 0) {
+                alert('Pilih minimal 1 porsi menu terlebih dahulu sebelum mengirim Pre-Order.');
+                return;
+            }
+
+            const nama = document.getElementById('nama-pemesan').value.trim();
+            const waPemesan = document.getElementById('wa-pemesan').value.trim();
+            const metodeAmbil = document.getElementById('metode-ambil').value;
+            const metodeBayar = document.getElementById('metode-bayar').value;
+            const catatan = document.getElementById('catatan-pesanan').value.trim() || '-';
+
+            const subRoti = qtyRoti * HARGA_ROTI;
+            const subAsinan = qtyAsinan * HARGA_ASINAN;
+            const totalItem = qtyRoti + qtyAsinan;
+            const ongkir = isAntarKelas() ? ONGKIR_KELAS : 0;
+            const totalHarga = subRoti + subAsinan + ongkir;
+
+            const pesan = [
+                `Halo Admin *${NAMA_ADMIN_WA}* (*Melt & Zest* • IG: @melt_zest), saya ingin melakukan Pre-Order Bazar *BISFEST 2026* (Universitas Pamulang Serang):`,
+                '',
+                '*RINCIAN PESANAN:*',
+                `• Nama Pemesan: ${nama}`,
+                `• No. WhatsApp: ${waPemesan}`,
+                qtyRoti > 0 ? `• Roti Ice Cream (${qtyRoti}x @ Rp 13.000): ${formatRupiah(subRoti)}` : null,
+                qtyAsinan > 0 ? `• Asinan Buah (${qtyAsinan}x @ Rp 10.000): ${formatRupiah(subAsinan)}` : null,
+                `• Total Porsi: ${totalItem} Porsi`,
+                `• Opsi Pengambilan: ${metodeAmbil}`,
+                `• Ongkos Kirim: ${formatRupiah(ongkir)}`,
+                `• *Total Pembayaran: ${formatRupiah(totalHarga)}*`,
+                `• Metode Pembayaran: ${metodeBayar}`,
+                `• Catatan / Kode Kelas: ${catatan}`
+            ].filter(Boolean).join('\n');
+
+            const urlWA = `https://wa.me/${WA_ADMIN}?text=${encodeURIComponent(pesan)}`;
+            window.open(urlWA, '_blank', 'noopener,noreferrer');
+        }
+
+        function ambilDaftarRating() {
+            try {
+                const tersimpan = localStorage.getItem(STORAGE_KEY_RATINGS);
+                if (tersimpan) {
+                    const parsed = JSON.parse(tersimpan);
+                    if (Array.isArray(parsed)) {
+                        return parsed;
+                    }
+                }
+            } catch (e) {
+                // Abaikan jika localStorage tidak tersedia
+            }
+            return [];
+        }
+
+        function simpanDaftarRating(daftar) {
+            try {
+                localStorage.setItem(STORAGE_KEY_RATINGS, JSON.stringify(daftar));
+            } catch (e) {
+                // Abaikan jika localStorage tidak tersedia
+            }
+        }
+
+        function buatBintang(nilai) {
+            const angka = Math.min(5, Math.max(0, Math.round(Number(nilai)) || 0));
+            return '★'.repeat(angka) + '☆'.repeat(5 - angka);
+        }
+
+        function buatInisial(nama) {
+            const kata = (nama || 'PB').trim().split(/\s+/);
+            return kata.slice(0, 2).map(k => k[0]?.toUpperCase() || '').join('') || 'PB';
+        }
+
+        function escapeHTML(teks) {
+            return String(teks || '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function renderDaftarRating() {
+            const daftar = ambilDaftarRating();
+            const wadah = document.getElementById('daftar-ulasan');
+            const rataEl = document.getElementById('rata-rata-rating');
+            const bintangRataEl = document.getElementById('bintang-rata-rata');
+            const jumlahEl = document.getElementById('jumlah-ulasan');
+
+            if (!wadah) return;
+
+            const totalNilai = daftar.reduce((acc, item) => acc + (Number(item.rating) || 5), 0);
+            const rataRata = daftar.length > 0 ? (totalNilai / daftar.length).toFixed(1) : '0.0';
+
+            if (rataEl) rataEl.textContent = rataRata;
+            if (bintangRataEl) bintangRataEl.textContent = buatBintang(daftar.length > 0 ? rataRata : 0);
+            if (jumlahEl) jumlahEl.textContent = daftar.length;
+
+            if (daftar.length === 0) {
+                wadah.innerHTML = `
+                    <div class="md:col-span-3 bg-white/5 border border-dashed border-white/20 rounded-2xl p-8 text-center">
+                        <p class="font-bold text-white text-base">Belum ada ulasan</p>
+                        <p class="text-sm text-amber-100/70 mt-1">Jadilah yang pertama memberi rating setelah pesananmu selesai!</p>
+                    </div>
+                `;
+                return;
+            }
+
+            wadah.innerHTML = daftar.map(item => `
+                <div class="bg-white/5 border border-white/10 p-6 rounded-2xl flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-2 mb-3">
+                            <span class="text-amber-400 text-base tracking-wide">${buatBintang(item.rating)}</span>
+                            <span class="text-[11px] bg-amber-400/15 text-amber-200 px-2.5 py-0.5 rounded-full font-semibold">
+                                ${escapeHTML(item.menu)}
+                            </span>
+                        </div>
+                        <p class="text-amber-100/90 text-sm leading-relaxed mb-4">
+                            "${escapeHTML(item.komentar)}"
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-3 pt-2 border-t border-white/10">
+                        <div class="w-9 h-9 rounded-full bg-amber-400 text-red-950 flex items-center justify-center font-bold text-xs shrink-0">
+                            ${escapeHTML(buatInisial(item.nama))}
+                        </div>
+                        <div>
+                            <p class="font-bold text-sm text-white">${escapeHTML(item.nama)}</p>
+                            <p class="text-xs text-amber-200/60">Rating ${Number(item.rating) || 5}/5</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function tambahRatingOtomatis(event) {
+            event.preventDefault();
+
+            const nama = document.getElementById('nama-pengulas').value.trim();
+            const menu = document.getElementById('menu-diulas').value;
+            const rating = parseInt(document.getElementById('nilai-rating').value, 10) || 5;
+            const komentar = document.getElementById('komentar-rating').value.trim();
+            const statusEl = document.getElementById('status-rating');
+
+            if (!nama || !komentar) return;
+
+            const daftar = ambilDaftarRating();
+            daftar.unshift({ nama, menu, rating, komentar });
+            simpanDaftarRating(daftar);
+            renderDaftarRating();
+
+            document.getElementById('form-rating').reset();
+            document.getElementById('nilai-rating').value = '5';
+
+            if (statusEl) {
+                statusEl.textContent = `Terima kasih, ${nama}! Rating ${rating}/5 Anda telah otomatis tampil di daftar ulasan.`;
+            }
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            pasangFallbackGambar();
+            hitungTotal();
+            renderDaftarRating();
+            if (window.lucide) {
+                window.lucide.createIcons();
+            }
+        });
+    </script>
+</body>
+</html>
